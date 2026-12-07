@@ -10,7 +10,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  `This codebase has one commit message, 'fix stuff', used 412 times, and the only documentation is a comment that says 'good luck', written by someone who left in 2019.`;
+  `This codebase has one commit message, 'fix stuff', used 412 times, and the only documentation is a comment that says 'good luck', written by one dev who left in 2019.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
