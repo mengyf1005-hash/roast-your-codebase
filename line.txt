@@ -1,1 +1,1 @@
-This codebase has one commit message, 'fix stuff', used 412 times, and the only documentation is a comment that says 'good luck', written by someone who left in 2019.
+This codebase has one commit message, 'fix stuff', used 412 times, and the only documentation is a comment that says 'good luck', written by one dev who left in 2019.
